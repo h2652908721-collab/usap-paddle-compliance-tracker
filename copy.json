@@ -1,0 +1,70 @@
+{
+  "brand": "PaddleCheck",
+  "tagline": "Real-time USAP paddle compliance status lookup",
+  "hero_headline": "Is your paddle still officially approved?",
+  "hero_sub": "Check USAP approval/withdrawal status, second-hand viability and compliant alternatives instantly",
+  "pains": [
+    "USAP approval lists are scattered across their website and change without notice – you never know if your paddle is still legal",
+    "Bought a second-hand paddle only to discover it was withdrawn from approval – can't use it in tournament play",
+    "Worried a new paddle you just purchased will be decommissioned soon – your money wasted"
+  ],
+  "features": [
+    {
+      "title": "Real-Time Compliance Check",
+      "desc": "Model number → instant official approval, withdrawal or downgrade status"
+    },
+    {
+      "title": "Complete Withdrawal History",
+      "desc": "See test batches, dates and reasons for each decommissioning – no surprises"
+    },
+    {
+      "title": "Second-Hand Market Lookup",
+      "desc": "Verify before purchasing that a used paddle is still legal for competition"
+    },
+    {
+      "title": "Approved Alternatives",
+      "desc": "Paddle discontinued? Get recommendations for certified replacements at the same price point and playing style"
+    }
+  ],
+  "how": [
+    {
+      "step": "Enter your paddle model",
+      "desc": "Brand + model with fuzzy search support"
+    },
+    {
+      "step": "View the compliance profile",
+      "desc": "Official status, test history and second-hand legality on one page"
+    },
+    {
+      "step": "Buy with confidence",
+      "desc": "Decide whether to upgrade or find alternatives – you know your options for both new and used"
+    }
+  ],
+  "proof": "First beta users will directly influence which brands and markets we prioritize tracking",
+  "cta": "Join the beta",
+  "cta_sub": "Free trial – get email notifications of compliance updates",
+  "faq": [
+    {
+      "q": "Where does your data come from?",
+      "a": "Real-time sync with official USAP approval and withdrawal lists, plus test history and second-hand market intel"
+    },
+    {
+      "q": "How frequently do you update?",
+      "a": "USAP publishes weekly – we synchronize within 24 hours with mobile push alerts"
+    },
+    {
+      "q": "What if your results don't match USAP's official data?",
+      "a": "USAP official records are the source of truth. Report any discrepancies immediately – we pay for verified corrections"
+    }
+  ],
+  "seo_pages": [
+    "Complete list of USAP decommissioned paddles 2024-2025",
+    "How to verify if a pickleball paddle has been officially withdrawn",
+    "Why heat-treated pickleball paddles are being decommissioned by USAP",
+    "Verify paddle compliance certification before you buy",
+    "Pre-purchase compliance checks for second-hand pickleball paddles",
+    "Shop safely: approved paddle alternatives and comparisons"
+  ],
+  "disclaimer": "This is an independent compliance lookup tool, not affiliated with USAP, and does not constitute legal advice. Always verify the current status on the official USAP website before purchasing or using any paddle in competition.",
+  "lang": "en"
+}
